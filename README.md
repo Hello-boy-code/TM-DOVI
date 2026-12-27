@@ -47,9 +47,11 @@ Model Weights
 We are very grateful for these excellent works [Hrnet](https://github.com/bubbliiiing/hrnet-pytorch)、[Vision mamba](https://github.com/hustvl/Vim), which have provided the basis for our framework.
 *****
 ## Citation
+```bibtex
 @article{fu2027tomato,
   title={A tomato maturity detection method against occlusion and variable illumination},
   author={Fu, Bo and Li, Wenzhe and Wang, Di and Zhao, Hui and Li, Ximing and Cui, Dongdong and Cheein, Fernando Auat},
   journal={Computers and Electronics in Agriculture},
   year={2027}
 }
+```
