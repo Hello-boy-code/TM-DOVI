@@ -4,7 +4,7 @@
 ![pytorch](https://img.shields.io/badge/pytorch-2.4.1-purple)
 
 
-## A Robust Tomato Maturity Detection Method Against Occlusion and Variable Illumination
+## 🍅 A Robust Tomato Maturity Detection Method Against Occlusion and Variable Illumination
 ![image](figure/all_image.png)
 *****
 ## Requirements
